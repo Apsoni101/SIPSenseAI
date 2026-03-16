@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Colors -->
+    <color name="brand_primary">#0F9D58</color>
+    <color name="brand_primary_dark">#0A6E3F</color>
+
+    <!-- Backgrounds -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+
+    <color name="card_light">#FFFFFF</color>
+    <color name="card_dark">#1E1E1E</color>
+
+    <color name="input_light">#F9FAFB</color>
+    <color name="input_dark">#2A2A2A</color>
+
+    <!-- Text -->
+    <color name="text_primary_light">#1A1A1A</color>
+    <color name="text_primary_dark">#F5F5F5</color>
+
+    <color name="text_secondary_light">#6B7280</color>
+    <color name="text_secondary_dark">#A0A0A0</color>
+
+    <!-- Borders -->
+    <color name="border_light">#E5E7EB</color>
+    <color name="border_dark">#333333</color>
+
+    <!-- Error -->
+    <color name="error">#EF4444</color>
+
+    <!-- Utility -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+</resources>

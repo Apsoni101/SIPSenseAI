@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "192621972538",
+    "project_id": "sipsense-ai",
+    "storage_bucket": "sipsense-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192621972538:android:bccb7a7f8d4b7ebbe47903",
+        "android_client_info": {
+          "package_name": "com.aps.sipsenseai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3TzKP9p_x7jkKIYCoYt-6Uafw3rAP9lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
