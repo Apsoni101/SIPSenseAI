@@ -12,11 +12,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import com.aps.sipsenseai.core.typography.AppTypography
 
-/* ── Brand gradient ── */
 private val BrandPrimary = Color(0xFF0F9D58)
 private val BrandPrimaryDark = Color(0xFF0A6E3F)
 
-/* ── Error ── */
 private val ErrorRed = Color(0xFFEF4444)
 
 /* ════════════════════ LIGHT ════════════════════ */

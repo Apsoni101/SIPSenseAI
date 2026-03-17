@@ -19,6 +19,7 @@
     <string name="password_placeholder">••••••••</string>
 
     <string name="login">Login</string>
+    <string name="logout">Log Out</string>
     <string name="login_success">Login Success</string>
     <string name="login_failed">Login failed try again</string>
 
@@ -57,5 +58,41 @@
     <string name="weak_password">Weak password</string>
     <string name="medium_password">Medium password</string>
     <string name="strong_password">Strong password</string>
+
+    <!-- Profile Screen -->
+    <string name="arjun_sharma">Arjun Sharma</string>
+    <string name="arjun_sharma_email">arjun.sharma@email.com</string>
+    <string name="moderate_risk_profile">Moderate Risk Profile</string>
+
+    <!-- Profile Stats -->
+    <string name="sips">SIPs</string>
+    <string name="invested">Invested</string>
+    <string name="portfolio_age">Portfolio Age</string>
+    <string name="sips_count">5</string>
+    <string name="invested_amount">₹1.5L</string>
+    <string name="portfolio_age_value">3.2 yrs</string>
+
+    <!-- Profile Sections -->
+    <string name="account">Account</string>
+    <string name="activity">Activity</string>
+    <string name="preferences">Preferences</string>
+    <string name="account_caps">ACCOUNT</string>
+    <string name="activity_caps">ACTIVITY</string>
+    <string name="preferences_caps">PREFERENCES</string>
+
+    <!-- Account Items -->
+    <string name="personal_info">Personal Info</string>
+    <string name="bank_accounts">Bank Accounts</string>
+    <string name="documents">Documents</string>
+
+    <!-- Activity Items -->
+    <string name="add_sip">Add SIP</string>
+    <string name="my_goals">My Goals</string>
+    <string name="notifications">Notifications</string>
+
+    <!-- Preferences Items -->
+    <string name="settings">Settings</string>
+    <string name="security_and_privacy">Security &amp; Privacy</string>
+    <string name="help_and_support">Help &amp; Support</string>
 
 </resources>
