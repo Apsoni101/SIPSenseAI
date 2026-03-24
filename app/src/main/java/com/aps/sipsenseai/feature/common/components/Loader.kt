@@ -1,8 +1,10 @@
 package com.aps.sipsenseai.feature.common.components
 
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
 import com.airbnb.lottie.compose.LottieAnimation
 import com.airbnb.lottie.compose.LottieCompositionSpec
 import com.airbnb.lottie.compose.animateLottieCompositionAsState
@@ -31,6 +33,7 @@ fun Loader(
 
     LottieAnimation(
         composition = composition,
-        progress = { progress }
+        progress = { progress },
+        modifier = Modifier.fillMaxSize()
     )
 }

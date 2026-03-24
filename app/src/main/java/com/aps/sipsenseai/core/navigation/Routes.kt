@@ -11,4 +11,6 @@ sealed class Routes(val route: String) {
     object INSIGHTS : Routes("insights")
     object PORTFOLIO : Routes("portfolio")
     object PROFILE : Routes("profile")
+    object ADDSIP : Routes("addSip")
+    object AIINSIGHTS : Routes("aiInsights")
 }

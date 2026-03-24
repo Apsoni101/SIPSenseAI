@@ -16,11 +16,15 @@ fun RootNavGraph(navHostController: NavHostController) {
         composable(Routes.SPLASH.route) {
             SplashScreen(
                 onNavigateToAuth = {
-                    navHostController.navigate(Routes.LOGIN.route)
+                    navHostController.navigate(Routes.LOGIN.route) {
+                        popUpTo(Routes.SPLASH.route) { inclusive = true }
+                    }
                 },
                 onNavigateToDashboard = {
-                    navHostController.navigate(Routes.DASHBOARD.route)
+                    navHostController.navigate(Routes.DASHBOARD.route) {
+                        popUpTo(Routes.SPLASH.route) { inclusive = true }
 
+                    }
                 }
             )
         }

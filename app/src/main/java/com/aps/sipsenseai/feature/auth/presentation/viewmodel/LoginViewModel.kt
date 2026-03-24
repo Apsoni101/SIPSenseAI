@@ -9,6 +9,7 @@ import com.aps.sipsenseai.core.state_utils.UiState
 import com.aps.sipsenseai.feature.auth.domain.entity.UserEntity
 import com.aps.sipsenseai.feature.auth.domain.use_case.AuthUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asSharedFlow
@@ -46,7 +47,7 @@ class LoginViewModel @Inject constructor(private val authUseCase: AuthUseCase) :
             return
         }
 
-        viewModelScope.launch {
+        viewModelScope.launch(Dispatchers.IO) {
             _uiState.value = UiState(isLoading = true)
             val result = authUseCase.signInWithEmailAndPassword(
                 email = _email.value, password = password.value

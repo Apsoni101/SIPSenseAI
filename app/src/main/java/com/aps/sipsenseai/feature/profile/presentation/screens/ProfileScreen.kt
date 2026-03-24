@@ -24,10 +24,10 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.aps.sipsenseai.R
 import com.aps.sipsenseai.core.theme.SIPSenseAITheme
+import com.aps.sipsenseai.feature.common.components.CustomCard
 import com.aps.sipsenseai.feature.profile.presentation.components.LogoutButton
 import com.aps.sipsenseai.feature.profile.presentation.components.ProfileInfo
 import com.aps.sipsenseai.feature.profile.presentation.components.ProfileScreenButton
-import com.aps.sipsenseai.feature.profile.presentation.components.ProfileSectionCard
 import com.aps.sipsenseai.feature.profile.presentation.components.ProfileSectionLabel
 import com.aps.sipsenseai.feature.profile.presentation.components.StatsCard
 
@@ -55,7 +55,7 @@ fun ProfileScreen(
                 textAlign = TextAlign.Start
             )
             Spacer(modifier = Modifier.height(16.dp))
-            ProfileSectionCard(content = {
+            CustomCard(content = {
                 ProfileInfo(
                     name = stringResource(R.string.arjun_sharma),
                     email = stringResource(R.string.arjun_sharma_email),
@@ -79,7 +79,7 @@ fun ProfileScreen(
             Spacer(modifier = Modifier.height(16.dp))
             ProfileSectionLabel(R.string.account_caps)
             Spacer(modifier = Modifier.height(14.dp))
-            ProfileSectionCard(content = {
+            CustomCard(content = {
 
                 ProfileScreenButton(
                     icon = R.drawable.profile_ic, stringId = R.string.personal_info, onClick = {})
@@ -102,7 +102,7 @@ fun ProfileScreen(
             ProfileSectionLabel(R.string.activity_caps)
             Spacer(modifier = Modifier.height(14.dp))
 
-            ProfileSectionCard(content = {
+            CustomCard(content = {
 
                 ProfileScreenButton(
                     icon = R.drawable.add, stringId = R.string.add_sip, onClick = {})
@@ -125,7 +125,7 @@ fun ProfileScreen(
             ProfileSectionLabel(R.string.preferences_caps)
             Spacer(modifier = Modifier.height(14.dp))
 
-            ProfileSectionCard(content = {
+            CustomCard(content = {
 
                 ProfileScreenButton(
                     icon = R.drawable.settings,

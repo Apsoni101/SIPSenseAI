@@ -29,7 +29,10 @@ import com.aps.sipsenseai.feature.portfolio.presentation.screens.PortfolioScreen
 import com.aps.sipsenseai.feature.profile.presentation.screens.ProfileScreen
 
 @Composable
-fun DashboardScreen(initialSelectedItem: DashboardNavItem? = null) {
+fun DashboardScreen(
+    initialSelectedItem: DashboardNavItem? = null,
+    onAddSipButtonClick: () -> Unit = {},
+) {
 
     var selectedItem by remember { mutableStateOf(DashboardNavItem.Home) }
     Scaffold(
@@ -67,7 +70,10 @@ fun DashboardScreen(initialSelectedItem: DashboardNavItem? = null) {
 
         ContentScreen(
             modifier = Modifier.padding(padding),
-            selectedItem = initialSelectedItem ?: selectedItem
+            selectedItem = initialSelectedItem ?: selectedItem,
+            onCalculatorButtonClick = { selectedItem = DashboardNavItem.Calculator },
+            onAiInsightsButtonClick = { selectedItem = DashboardNavItem.Insights },
+            onAddSipButtonClick = onAddSipButtonClick
         )
 
     }
@@ -75,12 +81,20 @@ fun DashboardScreen(initialSelectedItem: DashboardNavItem? = null) {
 
 @Composable
 fun ContentScreen(
-    modifier: Modifier = Modifier, selectedItem: DashboardNavItem
+    modifier: Modifier = Modifier, selectedItem: DashboardNavItem,
+    onAddSipButtonClick: () -> Unit = {},
+    onCalculatorButtonClick: () -> Unit = {},
+    onAiInsightsButtonClick: () -> Unit = {},
 ) {
 
     when (selectedItem) {
 
-        DashboardNavItem.Home -> HomeScreen(modifier = modifier)
+        DashboardNavItem.Home -> HomeScreen(
+            modifier = modifier,
+            onCalculatorButtonClick = onCalculatorButtonClick,
+            onAiInsightsButtonClick = onAiInsightsButtonClick,
+            onAddSipButtonClick = onAddSipButtonClick
+        )
 
         DashboardNavItem.Portfolio -> PortfolioScreen(modifier = modifier)
 
