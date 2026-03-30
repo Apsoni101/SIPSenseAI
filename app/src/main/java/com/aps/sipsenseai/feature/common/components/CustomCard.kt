@@ -11,15 +11,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun CustomCard(content: @Composable () -> Unit) {
+fun CustomCard(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Card(
-        modifier = Modifier
+        modifier = modifier
             .padding(8.dp)
             .fillMaxWidth(), colors = CardDefaults.cardColors(
             containerColor = MaterialTheme.colorScheme.surface
         ), shape = RoundedCornerShape(24.dp), elevation = CardDefaults.cardElevation(6.dp)
     ) {
-
         content()
     }
 }

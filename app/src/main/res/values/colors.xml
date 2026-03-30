@@ -60,5 +60,9 @@
     <color name="logout_border_light">#FECDD3</color>
     <color name="logout_border_dark">#3A2A2A</color>
     <color name="logout_text">#EF4444</color>
+    <!-- Risk Levels -->
+    <color name="risk_low">#0F9D58</color>
+    <color name="risk_medium">#F59E0B</color>
+    <color name="risk_high">#EF4444</color>
 
 </resources>

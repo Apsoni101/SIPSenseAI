@@ -170,4 +170,53 @@
     <string name="fund_sbi_small_cap">SBI Small Cap Fund</string>
     <string name="fund_icici_balanced">ICICI Prudential Balanced Advantage</string>
     <string name="fund_parag_parikh">Parag Parikh Flexi Cap Fund</string>
+
+    <string name="chat">Chat</string>
+
+    <!-- Insights Health Score -->
+    <string name="portfolio_health_score">Portfolio Health Score</string>
+    <string name="health_score_out_of">/ 100</string>
+    <string name="health_good">Good Health 🌱</string>
+
+    <!-- Insights Quick Nav -->
+    <string name="ai_chat">AI Chat</string>
+    <!-- Portfolio Health Score Labels -->
+    <string name="good_health">Good Health 🌱</string>
+    <string name="excellent_health">Excellent Health 🚀</string>
+    <string name="fair_health">Fair Health ⚠️</string>
+    <string name="poor_health">Poor Health 🔴</string>
+    <string name="critical_health">Critical Health 💀</string>
+    <string name="simulator">Simulator</string>
+
+    <!-- Insights Cards -->
+    <string name="your_insights">Your Insights</string>
+    <string name="confidence">Confidence</string>
+
+    <!-- Risk Labels -->
+    <string name="risk_label_low">Low</string>
+    <string name="risk_label_medium">Medium</string>
+    <string name="risk_label_high">High</string>
+
+
+    <!-- Portfolio Screen Header -->
+    <string name="my_portfolio">My Portfolio</string>
+
+    <!-- Portfolio Summary Card Labels -->
+    <string name="current">Current</string>
+    <string name="pnl">P&amp;L</string>
+
+    <!-- Portfolio Filter Chips -->
+    <string name="filter_all">All</string>
+    <string name="filter_equity">Equity</string>
+    <string name="filter_debt">Debt</string>
+    <string name="filter_hybrid">Hybrid</string>
+
+    <!-- Portfolio Fund Card Labels -->
+    <string name="sip_label">SIP</string>
+
+    <!-- Portfolio Fund Type Badges -->
+    <string name="fund_type_equity">Equity</string>
+    <string name="fund_type_debt">Debt</string>
+    <string name="fund_type_hybrid">Hybrid</string>
+
 </resources>
